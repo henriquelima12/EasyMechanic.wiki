@@ -10,7 +10,7 @@ A EasyMechanic é uma empresa criada com o intuito de proporcionar maior pratici
 * Sempre gostei de tecnologia, desde criança sempre estive ligado a tecnologia por conta dos meus videogames. Gosto de programar e desenvolver projetos. Sei programar em Python, Java, CSS, HTML e sempre gosto de estar me atualizando e melhorando.
 
 ### Fernando Kradich Perez Barreto
-* Sou o Fernando e curso sistemas de informação. Sou comprometido e dedicado na hora de realizar tarefas ou atribuições dadas a mim e a parte que mais me interessa na área de TI é pesquisa e estrutura de dados.
+* Sou o Fernando e atualmente estou cursando sistemas de informação. Sou comprometido e dedicado na hora de realizar tarefas ou atribuições dadas a mim e a parte que mais me interessa na área de TI é pesquisa e estrutura de dados.
 
 ### Henrique Lima Araújo
 * Comecei a me interessar por tecnologia a partir do momento que iniciei um curso técnico em informática, e, de lá pra cá, busco sempre aprimorar os meus conhecimentos relacionados com a área de TI, especialmente com a área de programação, na qual eu me interesso e me identifico bastante. Posso me considerar uma pessoa dedicada e com muita disposição para aprender cada vez mais.
