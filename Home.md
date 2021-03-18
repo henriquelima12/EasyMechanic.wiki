@@ -17,5 +17,3 @@ A EasyMechanic é uma empresa criada com o intuito de proporcionar maior pratici
 
 ### Lucas Lima Xavier dos Santos
 * Desde muito pequeno eu já me envolvia com tecnologia, gostava de computadores e celulares, porém não tinha muito conhecimento. Quando cresci, comecei a me envolver mais e criar mais gosto pela área. Me interesso mais pela área de hardware.
-
-https://drive.google.com/file/d/1RRTbJOF5EGcNW8CR3ss12N8o0AdxLyE4/view?usp=sharing
