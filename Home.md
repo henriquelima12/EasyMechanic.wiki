@@ -1,9 +1,9 @@
 # EasyMechanic
 
-A EasyMechanic é uma empresa criada com o intuito de proporcionar maior praticidade na solicitação de serviços mecânicos para o seu veículo. Nosso objetivo é desenvolver um sistema que possibilite ao usuário a consulta de mecânicos disponíveis em qualquer lugar do Brasil para a realização de serviços mecânicos a domicílio.
+A EasyMechanic é uma empresa criada com o intuito de proporcionar maior praticidade na solicitação de serviços mecânicos para o seu veículo. Nosso objetivo é a criação de um sistema que possibilite ao usuário a solicitação de serviços mecânicos em domicílio através da seleção de mecânicos que estejam perto de você.
 
 ## Descrição do sistema
-* O usuário cadastrado entrará no sistema. A partir disso, ele terá acesso à tela inicial, na qual ele poderá buscar mecânicos disponíveis em qualquer localidade previamente selecionada. Ao selecionar um mecânico, o usuário irá especificar o tipo de veículo e o problema em questão. Após isso, deve-se combinar a data e o horário para a realização do serviço.
+* O usuário cadastrado entrará no sistema. A partir disso, ele terá acesso à tela inicial, na qual ele poderá solicitar um serviço. Após isso, o usuário deverá indicar as informações gerais do veículo e o problema em questão. Após isso, ele deverá selecionar a data, horário e o local para a realização do serviço. O usuário poderá escolher o mecânico disponível que esteja mais próximo do local indicado, proporcionando maior rapidez no processo. 
 
 ## Membros
 ### Felipe Dantas Tavares
