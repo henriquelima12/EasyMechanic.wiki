@@ -1,5 +1,4 @@
-# Telas e Navegação
-Selecionar o tipo de usuário com base nas duas categorias a seguir: 
+# Telas e Navegação 
 ![selecionar](https://user-images.githubusercontent.com/64618737/115163085-85bc5300-a07d-11eb-8891-64387ff781fd.png)
 
 ## Seção Cliente
