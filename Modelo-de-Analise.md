@@ -12,4 +12,4 @@
 ![clientes3](https://user-images.githubusercontent.com/64618737/115408197-0e92d600-a1c7-11eb-85db-ffd0c759d718.png)
 
 ## Seção Mecânico
-![mecanicos](https://user-images.githubusercontent.com/64618737/115163030-37a74f80-a07d-11eb-8da5-62219d6d91c2.png)
+![mecanicos2](https://user-images.githubusercontent.com/64618737/115408738-806b1f80-a1c7-11eb-8b56-f3a1ed48e6ea.png)
