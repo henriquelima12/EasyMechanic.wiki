@@ -13,7 +13,7 @@ A EasyMechanic é uma empresa criada com o intuito de proporcionar maior pratici
 * Sou o Fernando e atualmente estou cursando sistemas de informação. Sou comprometido e dedicado na hora de realizar tarefas ou atribuições dadas a mim. A parte que mais me interessa dentro da área de TI é a pesquisa e a estrutura de dados.
 
 ### Henrique Lima Araújo
-* Comecei a me interessar por tecnologia a partir do momento que iniciei um curso técnico em informática, e, de lá pra cá, busco sempre aprimorar os meus conhecimentos relacionados com a área de TI, especialmente com a área de programação, na qual eu me interesso e me identifico bastante. Posso me considerar uma pessoa dedicada e com muita disposição para aprender cada vez mais.
+* Comecei a me interessar por tecnologia a partir do momento que iniciei um curso técnico em informática, e de lá pra cá, busco sempre aprimorar os meus conhecimentos relacionados com a área de TI, especialmente com a área de programação e desenvolvimento, na qual eu me interesso e me identifico bastante. Posso me considerar uma pessoa dedicada e com muita disposição para aprender cada vez mais.
 
 ### Lucas Lima Xavier dos Santos
 * Desde muito pequeno eu já me envolvia com tecnologia, gostava de computadores e celulares, porém não tinha muito conhecimento. Quando cresci, comecei a me envolver mais e criar mais gosto pela área. Me interesso mais pela área de hardware.
