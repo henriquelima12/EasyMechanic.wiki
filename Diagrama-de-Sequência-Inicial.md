@@ -1,0 +1,11 @@
+# Solicitar Serviço
+![Solicitar Serviço](https://user-images.githubusercontent.com/64618737/118419320-02991780-b692-11eb-9b6f-e168bae2da42.png)
+
+# Cadastrar Veículo
+![Cadastrar Veículo](https://user-images.githubusercontent.com/64618737/118419380-2fe5c580-b692-11eb-9ca6-8de4ad3df9b1.png)
+
+# Atender Ordem de Serviço
+![Atender Ordem de Serviço](https://user-images.githubusercontent.com/64618737/118419417-4e4bc100-b692-11eb-976e-4b3cbb437be2.png)
+
+# Finalizar Serviço
+![Finalizar Serviço](https://user-images.githubusercontent.com/64618737/118419454-6cb1bc80-b692-11eb-8071-d86e7fdca17a.png)
