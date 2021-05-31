@@ -14,4 +14,6 @@
 ## Reportar Problema
 ![Reportar Problema 3](https://user-images.githubusercontent.com/64618737/120126461-b6220180-c192-11eb-9289-0297e608b09e.png)
 
+
 # Diagrama de Classes de Projeto
+![diagrama de classes de projeto](https://user-images.githubusercontent.com/64618737/120126645-55df8f80-c193-11eb-9516-03ba987aa589.png)
