@@ -5,5 +5,13 @@
 ## Cadastrar Veículo
 ![Cadastrar Veículo 3](https://user-images.githubusercontent.com/64618737/120126263-1c5a5480-c192-11eb-86e2-86e5f0d6303b.png)
 
+## Atender Ordem de Serviço
+![Atender Ordem de Serviço 3](https://user-images.githubusercontent.com/64618737/120126364-69d6c180-c192-11eb-9f7c-a6d57b9f144d.png)
+
+## Finalizar Serviço
+![Finalizar Serviço 3](https://user-images.githubusercontent.com/64618737/120126425-98ed3300-c192-11eb-9321-eae5d2126b80.png)
+
+## Reportar Problema
+![Reportar Problema 3](https://user-images.githubusercontent.com/64618737/120126461-b6220180-c192-11eb-9289-0297e608b09e.png)
 
 # Diagrama de Classes de Projeto
