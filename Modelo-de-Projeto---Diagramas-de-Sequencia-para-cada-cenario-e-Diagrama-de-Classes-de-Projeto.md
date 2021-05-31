@@ -22,4 +22,4 @@ Link para melhor vizualização: https://drive.google.com/file/d/1_O9IxzNJKgcF4I
 
 # Diagrama de Classes de Projeto
 ![Diagrama de Classes de Projeto 3](https://user-images.githubusercontent.com/64618737/120241064-67c73e00-c238-11eb-8b94-60c8271a69f7.png)
-Link para melhor vizualização: https://drive.google.com/file/d/1DPCJFSouDdOHKgohuKkyoPEFsGNmjcaH/view?usp=sharing
+Link para melhor vizualização: https://drive.google.com/file/d/1SfC6zMuQU6R9-W75visMrW49DkIvvy_J/view?usp=sharing
