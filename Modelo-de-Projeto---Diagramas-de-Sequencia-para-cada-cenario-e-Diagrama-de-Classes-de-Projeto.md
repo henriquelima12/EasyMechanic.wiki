@@ -21,5 +21,5 @@ Link para melhor vizualização: https://drive.google.com/file/d/1_O9IxzNJKgcF4I
 
 
 # Diagrama de Classes de Projeto
-![Diagrama de Classes de Projeto 2](https://user-images.githubusercontent.com/64618737/120227422-7e14d000-c21f-11eb-965f-e2cfa8eb0450.png)
+![Diagrama de Classes de Projeto 3](https://user-images.githubusercontent.com/64618737/120241064-67c73e00-c238-11eb-8b94-60c8271a69f7.png)
 Link para melhor vizualização: https://drive.google.com/file/d/1DPCJFSouDdOHKgohuKkyoPEFsGNmjcaH/view?usp=sharing
